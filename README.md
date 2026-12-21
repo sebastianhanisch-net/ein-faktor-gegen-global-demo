@@ -115,7 +115,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Die App läuft lokal auf Port 9661 (`.streamlit/config.toml`). Die Tests laufen in der CI unter Python 3.12.
+Lokal läuft die App mit `streamlit run app.py --server.port 9661` auf Port 9661. Die Tests laufen in der CI unter Python 3.12.
 
 ## Tests ausführen
 
